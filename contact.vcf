@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ahmed;Thasim;;;
+FN:Thasim Ahmed
+ORG:BioCorp
+TITLE:Corporate Representative
+TEL;TYPE=WORK,VOICE:+971529491797
+EMAIL;TYPE=INTERNET:thasimahmed@biocorp.in
+URL:https://biocorp.in
+END:VCARD

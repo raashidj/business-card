@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thasim Ahmed | BioCorp</title>
+  <meta name="description" content="Digital business card for Thasim Ahmed at BioCorp - biodegradable products." />
+  <meta name="theme-color" content="#ffffff" />
+  <style>
+    :root{
+      --green: #1a7d36;
+      --text: #222;
+      --muted: #666;
+      --card-bg: #fff;
+    }
+    html,body{height:100%;margin:0;background:#ffffff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;}
+    .card{
+      width:100%;
+      max-width:360px;
+      background:var(--card-bg);
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(10,10,10,0.06);
+      border:1px solid rgba(0,0,0,0.04);
+      padding:28px;
+      box-sizing:border-box;
+      text-align:left;
+    }
+    .header{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+    .mark{
+      width:56px;height:56px;border-radius:10px;
+      display:flex;align-items:center;justify-content:center;
+      background:linear-gradient(180deg,var(--green),#0f5c2a);
+      color:white;font-weight:700;font-size:18px;
+      box-shadow:0 4px 14px rgba(26,125,54,0.12);
+    }
+    .company{font-size:0.95rem;font-weight:700;color:var(--green);letter-spacing:0.6px;}
+    .name{font-size:1.25rem;font-weight:700;color:var(--text);margin:0 0 2px 0;}
+    .title{font-size:0.95rem;color:var(--muted);margin:0 0 14px 0;}
+    .contact a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green);font-weight:600;margin:8px 0;font-size:0.95rem;}
+    .contact a .meta{color:var(--muted);font-weight:400;margin-left:4px;}
+    .footer{margin-top:18px;border-top:1px solid rgba(0,0,0,0.04);padding-top:12px;font-size:0.85rem;color:var(--muted);}
+    .btn{
+      display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;border:1px solid rgba(26,125,54,0.12);
+      background:transparent;color:var(--green);font-weight:600;font-size:0.9rem;margin-top:8px;
+    }
+    @media (max-width:420px){
+      .card{padding:20px}
+      .mark{width:48px;height:48px;font-size:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="BioCorp digital business card for Thasim Ahmed">
+      <div class="header">
+        <div class="mark" aria-hidden="true">BC</div>
+        <div>
+          <div class="company">BioCorp</div>
+          <h1 class="name">Thasim Ahmed</h1>
+          <div class="title">Corporate Representative</div>
+        </div>
+      </div>
+
+      <div class="contact" aria-label="contact information">
+        <a href="tel:+971529491797">📞 +971 52 949 1797 <span class="meta">Call</span></a>
+        <a href="mailto:thasimahmed@biocorp.in">✉️ thasimahmed@biocorp.in <span class="meta">Email</span></a>
+        <a href="https://biocorp.in" target="_blank" rel="noopener noreferrer">🌐 biocorp.in <span class="meta">Website</span></a>
+        <a class="btn" href="contact.vcf" download>Download Contact (vCard)</a>
+      </div>
+
+      <div class="footer">
+        Sustainable packaging • Biodegradable & recyclable products<br>
+        <small>Designed for quick mobile viewing — share via QR code or link.</small>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
